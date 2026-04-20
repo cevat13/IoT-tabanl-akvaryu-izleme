@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment files
+.env
+
+# AWS IoT certificates - DO NOT UPLOAD
+*.pem
+*.key
+*.crt
+AmazonRootCA1.pem
+device-certificate.pem.crt
+private.pem.key
+
+# OS / editor
+.DS_Store
+.vscode/
